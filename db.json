@@ -1,0 +1,28 @@
+{
+  "job": [
+    {
+      "id": "3d50",
+      "companyName": "Microsoft",
+      "position": "Junior Tester",
+      "status": "Interview",
+      "date": "2025-11-24",
+      "notes": "prepare well"
+    },
+    {
+      "id": "d1c9",
+      "companyName": "Apple",
+      "position": "DEV",
+      "status": "Offer",
+      "date": "2025-11-01",
+      "notes": "do well"
+    },
+    {
+      "id": "95a7",
+      "companyName": "Google",
+      "position": "jr dev",
+      "status": "Applied",
+      "date": "2025-12-05",
+      "notes": "rr"
+    }
+  ]
+}
